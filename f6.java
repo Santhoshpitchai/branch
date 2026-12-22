@@ -13,6 +13,7 @@ public class f6{
         }
         else{
             System.out.println(number+ " the number is odd no");
+            System.out.println("hi hello odd no is printed ");
         }
 
 

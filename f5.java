@@ -10,9 +10,12 @@ public class f5{
         if (number%2==0){
 
             System.out.println(number+  "the number is the even no");
+
+            System.out.println("hi hello we are printing the even no  ");
         }
         else{
             System.out.println(number+ " the number is odd no");
+            System.out.println("hi hello odd no is printed ");
         }
 
 
